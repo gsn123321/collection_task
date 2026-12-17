@@ -9,7 +9,7 @@ int main()
     std::string text;
     std::string word;
 
-    std::cout << "Enter text: ";
+    std::cout << "enter text: ";
     std::getline(std::cin, text);
 
     text += ' ';
@@ -38,7 +38,7 @@ int main()
         }
     }
 
-    std::cout << "\nWord frequency:\n";
+    std::cout << "\nword frequency:\n";
 
     for (auto element : words)
     {
@@ -59,7 +59,7 @@ int main()
             }
         }
 
-        std::cout << "\nMost frequent word: " << maxWord << '\n';
-        std::cout << "Count: " << maxCount << '\n';
+        std::cout << "\nmost frequent word: " << maxWord << '\n';
+        std::cout << "count: " << maxCount << '\n';
     }
 }
